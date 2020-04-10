@@ -27,18 +27,18 @@
 
 #### Architecture
 ##### Back End Architecture
-* [High-Level Architecture](https://github.com/PreetPatel/Dinr/wiki)
-* [Database Schema](https://github.com/PreetPatel/Dinr/wiki)
-* [APIs](https://github.com/PreetPatel/Dinr/wiki)
+* [High-Level Architecture](https://github.com/PreetPatel/Dinr/wiki/High-Level-Architecture)
+* [Database Schema](https://github.com/PreetPatel/Dinr/wiki/Database-Schema)
+* [APIs](https://github.com/PreetPatel/Dinr/wiki/APIs)
 ##### Front End Architecture
-* [Components](https://github.com/PreetPatel/Dinr/wiki)
-* [Routing and State Management](https://github.com/PreetPatel/Dinr/wiki)
+* [Components](https://github.com/PreetPatel/Dinr/wiki/Components)
+* [Routing & State Management](https://github.com/PreetPatel/Dinr/wiki/Routing-&-State-Management)
 ##### Testing Architecture
-* [Test Plan](https://github.com/PreetPatel/Dinr/wiki)
+* [Test Plan](https://github.com/PreetPatel/Dinr/wiki/Test-Plan)
 
 ***
 
 #### Project Management
-* [Meeting Minutes](https://github.com/PreetPatel/Dinr/wiki)
-* [Team & Contributions](https://github.com/PreetPatel/Dinr/wiki)
+* [Meeting Minutes](https://github.com/PreetPatel/Dinr/wiki/Meeting-Minutes)
+* [Team & Contributions](https://github.com/PreetPatel/Dinr/wiki/Team-&-Contributions)
 
