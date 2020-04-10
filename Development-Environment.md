@@ -1,24 +1,30 @@
-# Setup & System Requirements
+## Setup and system requirements
 
 TODO: Write required software, versions, etc. here
 
 ***
 
-# Running the back end
+## Setting up the database
 
-## Usage
-
-### Install dependencies
-
-TODO: Write relevant instructions
+TODO: Write instructions to create and set up database here
 
 ***
 
-# Running the front end
+## Running the back end
 
-## Usage
+### Usage
 
-### Install dependencies
+#### Install dependencies
+
+TODO: Write instructions to install dependencies and run the back end here
+
+***
+
+## Running the front end
+
+### Usage
+
+#### Install dependencies
 
 If you are running this app for the first time, make sure you install yarn dependencies
 
@@ -32,13 +38,13 @@ before running Dinr on ios, you will need to install all the Pods. Make sure you
 cd ios && pod install && cd ..
 ```
 
-### Run on iOS (Only available on MacOS. You will need to have XCode installed together with Command Line Tools)
+#### Run on iOS (Only available on MacOS. You will need to have XCode installed together with Command Line Tools)
 
 ```
 yarn ios
 ```
 
-### Run on Android
+#### Run on Android
 
 ```
 yarn android
