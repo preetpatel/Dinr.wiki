@@ -42,3 +42,5 @@
 * [Meeting Minutes](https://github.com/PreetPatel/Dinr/wiki/Meeting-Minutes)
 * [Team & Contributions](https://github.com/PreetPatel/Dinr/wiki/Team-&-Contributions)
 
+***
+
