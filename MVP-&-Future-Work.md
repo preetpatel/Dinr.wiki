@@ -10,7 +10,9 @@ Our goal is to complete the MVP (must-have) features as well as the should-have 
 
 ***
 
-## In Project Scope
+## Features List
+
+### In Project Scope
 
 **_Must-have (MVP):_**
 * The user should be able to create a session and add other users to this session to start a round
@@ -24,7 +26,7 @@ Our goal is to complete the MVP (must-have) features as well as the should-have 
 * The restaurant profile could also include the menu (however this may come at the expense of the two-minute time limit)
 * There could be a general “Top Picks” page for users to see which restaurants are popular among other users using this app
 
-## Future Work
+### Future Work
 
 **_Could-have:_**
 * The user should be able to create and maintain their own account and profile
