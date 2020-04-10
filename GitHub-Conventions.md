@@ -1,1 +1,3 @@
-### TODO: Write GitHub conventions
+## Issues
+
+## Labels
