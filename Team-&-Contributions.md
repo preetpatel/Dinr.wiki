@@ -1,6 +1,8 @@
-Each team member is listed below, along with their Github ID and contributions.
+### Team Name: Blue Butterfly (Group 3)
 
 ### Team Members:
+
+Each team member is listed below, along with their Github ID and contributions.
 ***
 
 **Gargi Bansal**: [gargi-bansal](https://github.com/PreetPatel)
