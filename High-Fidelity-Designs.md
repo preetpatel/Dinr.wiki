@@ -1,1 +1,1 @@
-### TODO
+### TODO: Add images of hi-fi designs and explanation where necessary, and any UI conventions that must stay consistent throughout the app (colour scheme, font, font sizes, border radius, etc)
