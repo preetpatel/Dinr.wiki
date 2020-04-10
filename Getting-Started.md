@@ -10,4 +10,11 @@ However, development is not the only way that to contribute towards this project
 
 ***
 
-## Links:
+## Conventions & Guidelines:
+[Coding Conventions](https://github.com/PreetPatel/Dinr/wiki/Coding-Conventions)
+
+[GitHub Conventions](https://github.com/PreetPatel/Dinr/wiki/GitHub-Conventions)
+
+[Git Workflow](https://github.com/PreetPatel/Dinr/wiki/Git-Workflow)
+
+[Development Environment](https://github.com/PreetPatel/Dinr/wiki/Development-Environment)
