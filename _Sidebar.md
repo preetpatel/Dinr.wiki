@@ -1,7 +1,7 @@
 #### Overview
 * [Home](https://github.com/PreetPatel/Dinr/wiki)
 * [Code of Conduct](https://github.com/PreetPatel/Dinr/wiki/Code-of-Conduct)
-* [Licensing](https://github.com/PreetPatel/Dinr/wiki)
+* [Licensing](https://github.com/PreetPatel/Dinr/wiki/Licensing)
 
 *** 
 
