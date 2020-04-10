@@ -31,7 +31,7 @@ Notes:
 
 #### Meeting 3 - Sunday 12th April 15:00
 
-Attendees: Everyone
+Attendees: TBC
 
 Agenda:
 - Discuss reprioritisation of features
