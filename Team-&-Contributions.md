@@ -4,28 +4,28 @@ Each team member is listed below, along with their Github ID and contributions.
 ***
 
 **Gargi Bansal**: [gargi-bansal](https://github.com/PreetPatel)
-- contribution 1
+- CI/CD setup
 - contribution 2
 - ...
 
 ***
 
 **Lola Garden**: [lolagarden](https://github.com/lolagarden)
-- contribution 1
+- Backend scaffolding
 - contribution 2
 - ...
 
 ***
 
 **Preet Patel (Team Leader)**: [PreetPatel](https://github.com/PreetPatel)
-- contribution 1
+- Initial project setup
 - contribution 2
 - ...
 
 ***
 
 **Rupert Moran-Adcock**: [rmoradc](https://github.com/rmoradc)
-- contribution 1
+- Git templates
 - contribution 2
 - ...
 
