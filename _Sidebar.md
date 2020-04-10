@@ -7,21 +7,21 @@
 
 #### Contribution
 * [Getting Started](https://github.com/PreetPatel/Dinr/wiki/Getting-Started)
-* [Coding Conventions](https://github.com/PreetPatel/Dinr/wiki)
-* [Github Conventions](https://github.com/PreetPatel/Dinr/wiki)
-* [Git Workflow](https://github.com/PreetPatel/Dinr/wiki)
-* [Development Environment](https://github.com/PreetPatel/Dinr/wiki)
+* [Coding Conventions](https://github.com/PreetPatel/Dinr/wiki/Coding-Conventions)
+* [GitHub Conventions](https://github.com/PreetPatel/Dinr/wiki/GitHub-Conventions)
+* [Git Workflow](https://github.com/PreetPatel/Dinr/wiki/Git-Workflow)
+* [Development Environment](https://github.com/PreetPatel/Dinr/wiki/Development-Environment)
 
 ***
 
 #### Scope
-* [MVP & Future Work](https://github.com/PreetPatel/Dinr/wiki)
+* [MVP & Future Work](https://github.com/PreetPatel/Dinr/wiki/MVP-&-Future-Work)
 
 ***
 
 #### Prototyping
-* [Low Fidelity](https://github.com/PreetPatel/Dinr/wiki)
-* [High Fidelity](https://github.com/PreetPatel/Dinr/wiki)
+* [Low Fidelity Designs](https://github.com/PreetPatel/Dinr/wiki/Low-Fidelity-Designs)
+* [High Fidelity Designs](https://github.com/PreetPatel/Dinr/wiki/High-Fidelity-Designs)
 
 ***
 
