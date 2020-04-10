@@ -37,7 +37,7 @@ Agenda:
 - Discuss reprioritisation of features
 - Discuss starting on workflow, lo-fi and hi-fi designs
 - Database setup?
-- UML for front end code architecture (interfaces and what they contain)
+- Code structure for data received from/sent to APIs
 - Allocate work to be completed by the next meeting
 - Potentially set up a timeline for when things should be completed by
 
