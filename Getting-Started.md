@@ -10,7 +10,7 @@ However, development is not the only way that to contribute towards this project
 
 ***
 
-## Conventions & Guidelines:
+### Conventions & Guidelines:
 [Coding Conventions](https://github.com/PreetPatel/Dinr/wiki/Coding-Conventions)
 
 [GitHub Conventions](https://github.com/PreetPatel/Dinr/wiki/GitHub-Conventions)
