@@ -48,7 +48,7 @@
 * The title of the pull request should not just reference the issue number. It should succinctly describe the actual changes.
 * The body should provide more details about what changes have been made.
 * Add at least two reviewers to the PR.
-* Add the appropriate labels to the PR (including the 'needs review' label).
+* Add the appropriate [labels](https://github.com/PreetPatel/Dinr/wiki/GitHub-Conventions#labels) to the PR (including the 'needs review' label).
 * Link the PR to the corresponding Git issue.
 * Refer to the [Pull Request template](https://github.com/PreetPatel/Dinr/blob/master/.github/PULL_REQUEST_TEMPLATE/pull_request.md)
 
