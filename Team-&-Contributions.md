@@ -5,7 +5,7 @@ Each team member is listed below, along with their Github ID and contributions.
 
 **Gargi Bansal**: [gargi-bansal](https://github.com/PreetPatel)
 - CI/CD setup
-- contribution 2
+- Wiki documentation
 - ...
 
 ***
