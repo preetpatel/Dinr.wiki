@@ -1,11 +1,11 @@
-### Overview
+#### Overview
 * [Home](https://github.com/PreetPatel/Dinr/wiki)
 * [Code of Conduct](https://github.com/PreetPatel/Dinr/wiki)
 * [Licensing](https://github.com/PreetPatel/Dinr/wiki)
 
 *** 
 
-### Contribution
+#### Contribution
 * [Getting Started](https://github.com/PreetPatel/Dinr/wiki)
 * [Coding Conventions](https://github.com/PreetPatel/Dinr/wiki)
 * [Github Conventions](https://github.com/PreetPatel/Dinr/wiki)
@@ -14,30 +14,30 @@
 
 ***
 
-### Scope
+#### Scope
 * [MVP & Future Work](https://github.com/PreetPatel/Dinr/wiki)
 
 ***
 
-### Prototyping
+#### Prototyping
 * [Low Fidelity](https://github.com/PreetPatel/Dinr/wiki)
 * [High Fidelity](https://github.com/PreetPatel/Dinr/wiki)
 
 ***
 
-### Architecture
-#### Back End Architecture
+#### Architecture
+##### Back End Architecture
 * [High-Level Architecture](https://github.com/PreetPatel/Dinr/wiki)
 * [Database Schema](https://github.com/PreetPatel/Dinr/wiki)
 * [APIs](https://github.com/PreetPatel/Dinr/wiki)
-#### Front End Architecture
+##### Front End Architecture
 * [Components](https://github.com/PreetPatel/Dinr/wiki)
 * [Routing and State Management](https://github.com/PreetPatel/Dinr/wiki)
-#### Testing Architecture
+##### Testing Architecture
 * [Test Plan](https://github.com/PreetPatel/Dinr/wiki)
 
 ***
 
-### Project Management
+#### Project Management
 * [Meeting Minutes](https://github.com/PreetPatel/Dinr/wiki)
 * [Team & Contributions](https://github.com/PreetPatel/Dinr/wiki)
