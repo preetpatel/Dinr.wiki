@@ -6,7 +6,7 @@
 *** 
 
 #### Contribution
-* [Getting Started](https://github.com/PreetPatel/Dinr/wiki)
+* [Getting Started](https://github.com/PreetPatel/Dinr/wiki/Getting-Started)
 * [Coding Conventions](https://github.com/PreetPatel/Dinr/wiki)
 * [Github Conventions](https://github.com/PreetPatel/Dinr/wiki)
 * [Git Workflow](https://github.com/PreetPatel/Dinr/wiki)
