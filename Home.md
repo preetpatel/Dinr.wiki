@@ -1,7 +1,4 @@
-# Dinr - Because restaurants can't swipe left!
-*Presented by Blue Butterfly (Group 3)*
-
-Welcome to the Dinr Wiki!!! 
+**Welcome to the Dinr Wiki!!!**
 
 Dinr is a mobile application that makes choosing a restaurant to eat at easier for all the indecisive people out there. Simply join a session with a group of friends and swipe away at restaurants for a set amount of time. When the time is up, the application will recommend the three top restaurants based off your preferences.
 
