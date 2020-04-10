@@ -1,6 +1,6 @@
 **Welcome to the Dinr wiki!!!**
 
-Dinr is a mobile application that makes choosing a restaurant to eat at easier for all the indecisive people out there. Simply join a session with a group of friends, choose your settings and swipe away at restaurants for a set amount of time. When the time is up, the application will recommend the three top restaurants based off your preferences.
+Dinr is a mobile application that makes it easier to discover new restaurants and decide on where to eat (for all the indecisive people out there). Simply set up a session, invite your friends and swipe away. When the time is up, the application will recommend the three top restaurants based off all your preferences.
 
 To contribute to this project, see how to [Get Started](https://github.com/PreetPatel/Dinr/wiki/Getting-Started).
 
