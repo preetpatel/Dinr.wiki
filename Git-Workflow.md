@@ -102,6 +102,6 @@ Further reading: [Here](https://chris.beams.io/posts/git-commit/)
 ### Additional Resources:
 [ohmyz](https://ohmyz.sh/) - Make terminal pretty 
 
-[sourcetree](https://www.sourcetreeapp.com/) - UI for git                         
+[Sourcetree](https://www.sourcetreeapp.com/) - UI for git                         
 
-[dev.to](https://dev.to/dhruv/essential-git-commands-every-developer-should-know-2fl) - common Git commands to get started
+[dev.to](https://dev.to/dhruv/essential-git-commands-every-developer-should-know-2fl) - Common Git commands to get started
