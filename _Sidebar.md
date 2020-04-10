@@ -20,8 +20,8 @@
 ***
 
 ### Prototyping
-* [Low fidelity](https://github.com/PreetPatel/Dinr/wiki)
-* [High fidelity](https://github.com/PreetPatel/Dinr/wiki)
+* [Low Fidelity](https://github.com/PreetPatel/Dinr/wiki)
+* [High Fidelity](https://github.com/PreetPatel/Dinr/wiki)
 
 ***
 
@@ -38,6 +38,6 @@
 
 ***
 
-### Project Specific Information
+### Project Management
 * [Meeting Minutes](https://github.com/PreetPatel/Dinr/wiki)
 * [Team & Contributions](https://github.com/PreetPatel/Dinr/wiki)
