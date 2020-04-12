@@ -31,14 +31,27 @@ Notes:
 
 #### Meeting 3 - Sunday 12th April 15:00
 
+Attendees: Everyone
+
+Notes:
+- Discussed reprioritisation of features
+- Discussed workflow and hi-fi designs
+- No database required
+- Allocated work to be completed by the next meeting (Friday 17th April)
+  - Lola and Rupert to finish backend scaffolding and investigate APIs and what information we can retrieve
+  - Preet to continue with hi-fi designs and start on 'Swipe Screen' component
+  - Gargi to complete backend CI/CD, continue with hi-fi and start on basic screens (Splash screen, Home screen)
+
+***
+
+#### Meeting 4 - Friday 17th April TBC
+
 Attendees: TBC
 
 Agenda:
-- Discuss reprioritisation of features
-- Discuss starting on workflow, lo-fi and hi-fi designs
-- Database setup?
-- Code structure for data received from/sent to APIs
-- Allocate work to be completed by the next meeting
-- Potentially set up a timeline for when things should be completed by
+- List things to discuss
+- Topic 1
+- Topic 2
+- ...
 
 ***
