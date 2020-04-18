@@ -44,7 +44,7 @@ Notes:
 
 ***
 
-#### Meeting 4 - Friday 17th April TBC
+#### Meeting 4 - TBC
 
 Attendees: TBC
 
