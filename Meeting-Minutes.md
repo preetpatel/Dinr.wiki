@@ -34,7 +34,7 @@ Notes:
 Attendees: Everyone
 
 Notes:
-- Discussed reprioritisation of features
+- Discussed the reprioritisation of features
 - Discussed workflow and hi-fi designs
 - No database required
 - Allocated work to be completed by the next meeting (Friday 17th April)
@@ -44,7 +44,20 @@ Notes:
 
 ***
 
-#### Meeting 4 - TBC
+#### Meeting 4 - Saturday 25th April 16:00
+
+Attendees: Everyone
+
+Agenda:
+- Discussed how to split up front-end work
+- Discussed work to be completed by next meeting (Wednesday 6th May)
+  - Fixes to CI/CD
+  - Approve backend PR
+  - Some screens' UI to be completed (countdown, time up, swipe, settings) 
+
+***
+
+#### Meeting 5 - TBC
 
 Attendees: TBC
 
