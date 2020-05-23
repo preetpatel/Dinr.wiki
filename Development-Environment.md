@@ -1,8 +1,4 @@
-## Setup and system requirements
-
-TODO: Write the required software, versions, etc. here
-
-# Setting up the *Backend*
+# Setting up the Backend
 ## Dependencies
 The backend of this application is built in typescript using Node Js and Nest Js. 
 - Please install Node Js first by downloading it from [here](https://nodejs.org/en/). Installing Node will also install npm.js as well, which is used for package management.
@@ -26,7 +22,7 @@ To run the server make sure you are in the *server* directory.
 `$ npm run test`
 - This will run all unit tests.
 
-# Setting up and working on the *Front end*
+# Setting up the Front end
 ## Dependencies
 Like the backend, the front end is coded in typescript. You will need yarn installed to run and manage the front end. Instructions for installation methods can be found [here.](https://classic.yarnpkg.com/en/docs/install/#windows-stable)
 
