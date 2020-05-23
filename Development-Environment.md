@@ -10,7 +10,9 @@ TODO: Write the required software, versions, etc. here
 
 #### Install dependencies
 
-TODO: Write instructions to install dependencies and run the back end here
+```
+npm install
+```
 
 ***
 
