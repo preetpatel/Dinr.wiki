@@ -22,11 +22,11 @@ Our goal is to complete the MVP (must-have) features as well as the should-have 
 * All users should get exactly two minutes to swipe through the same restaurants which they can like, dislike or super-like
 * The top three most-swiped restaurants should be displayed so that the users can decide where to go
 
+### Future Work
+
 **_Should-have:_**
 * The restaurant profile could also include the menu (however this may come at the expense of the two-minute time limit)
 * There could be a general “Top Picks” page for users to see which restaurants are popular among other users using this app
-
-### Future Work
 
 **_Could-have:_**
 * The user should be able to create and maintain their own account and profile
