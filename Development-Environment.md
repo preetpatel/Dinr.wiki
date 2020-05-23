@@ -31,7 +31,7 @@ Like the backend, the front end is coded in typescript. You will need yarn insta
 To run the project locally on an Android emulator you will need to have Android Studio installed and running on your system. To ensure your environment is setup properly please follow the instructions found [here](https://reactnative.dev/docs/environment-setup). Carry out the steps under the "React Native CLI Quickstart" tab for your operating system.
 ### IOS
 If you wish to run Dinr on ios you will need a MacOS development environment and the following tools.
-- Xcode and Command Line Tools. Installation instructions for both be found [here.](https://www.embarcadero.com/starthere/xe5/mobdevsetup/ios/en/installing_xcode.html)
+- Xcode and Command Line Tools. Installation instructions for both can be found [here.](https://www.embarcadero.com/starthere/xe5/mobdevsetup/ios/en/installing_xcode.html)
 - CocoaPods, which can be installed from [here.](https://cocoapods.org/#install)
 
 ```
