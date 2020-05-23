@@ -14,6 +14,18 @@ TODO: Write the required software, versions, etc. here
 npm install
 ```
 
+#### Run server
+
+```
+npm run start
+```
+
+#### Test build
+
+```
+npm run test
+```
+
 ***
 
 ## Running the front end
