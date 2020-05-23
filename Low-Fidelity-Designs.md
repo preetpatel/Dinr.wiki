@@ -1,1 +1,0 @@
-### TODO: Add images of lo-fi designs and explanations where necessary
