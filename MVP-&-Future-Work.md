@@ -6,7 +6,7 @@ We have split the features and requirements of this application into three categ
 
 “Should-haves" and "could-haves" are features that may be nice to include but are not essential for the app to work. 
 
-Our goal is to complete the MVP (must-have) features as well as the should-have features by the end of this project. This leaves the could-have features as future work if someone were to continue working on this project.
+Our goal is to complete the MVP (must-have) features by the end of this project. This leaves the could-have features as future work if someone were to continue working on this project.
 
 ***
 
