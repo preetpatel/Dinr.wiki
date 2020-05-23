@@ -18,7 +18,6 @@ Description: This method is used to get a number of restaurants from Zomato base
 | lon           |Double        |Query         |
 
 
-**Example Response**
 _example request URL_: https://developers.zomato.com/api/v2.1/geocode?lat=35&lon=175
 
 `STATUS CODE: 200`
@@ -154,8 +153,6 @@ Description: This method is used to get the distance between two positions.
 | timeUnit      |String        |Query         |
 
 
-
-**Example Response**
 
 _example request URL_: https://dev.virtualearth.net/REST/v1/Routes/DistanceMatrix?origins=47.6044,-122.3345;47.6731,-122.1185;47.6149,-122.1936&destinations=45.5347,-122.6231;47.4747,-122.2057&travelMode=driving&key={BingMapsAPIKey}
 
