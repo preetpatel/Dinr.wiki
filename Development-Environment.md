@@ -1,6 +1,7 @@
 ## Setup and system requirements
 
 TODO: Write the required software, versions, etc. here
+
 You've just forked the main repository, you've set up a working branch and you're ready to start development. (Well, you should be if you've followed the [git workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow))
 The next thing you need to do is set up your dev environment in order to be able to view the web app and run tests. You're also going to have to get familiar with the architecture of the system in order to know where to go to add new functionality/fix bugs.
 There are four main components that you'll have to familiarize yourself with:
