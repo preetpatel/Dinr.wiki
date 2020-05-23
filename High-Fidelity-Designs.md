@@ -1,1 +1,1 @@
-### TODO: Add images of hi-fi designs and explanation where necessary, and any UI conventions that must stay consistent throughout the app (colour scheme, font, font sizes, border radius, etc)
+High-fidelity designs were created on Adobe XD and shared between team members in the Cloud. The following images show the designs for the various screens and specific states they are in.
