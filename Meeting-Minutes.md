@@ -57,14 +57,15 @@ Agenda:
 
 ***
 
-#### Meeting 5 - TBC
+#### Meeting 5 - Monday 18th May 13:00
 
-Attendees: TBC
+Attendees: Everyone
 
 Agenda:
-- List things to discuss
-- Topic 1
-- Topic 2
-- ...
+- Planned timeline for project completion
+- Assigned tasks to members
+  - Lola and Rupert to look at backend endpoints
+  - Gargi to complete pull requests and later help with backend
+  - Preet to complete pull requests and do work on backend
 
 ***
