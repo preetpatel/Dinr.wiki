@@ -2,6 +2,14 @@
 
 TODO: Write the required software, versions, etc. here
 
+### Android Studio
+To run the project locally on an Android emulator you will need to have Android Studio installed and running on your system. To ensure your environment is setup properly please follow the instructions found [here](https://reactnative.dev/docs/environment-setup). Carry out the steps under the "React Native CLI Quickstart" tab for your operating system.
+
+Once done navigate to the `mobile-app` folder and run `yarn android`.
+
+### IOS
+TODO
+
 ***
 
 ## Running the back end
