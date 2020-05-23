@@ -13,9 +13,10 @@ Each team member is listed below, along with their Github ID and contributions.
 ***
 
 **Lola Garden**: [lolagarden](https://github.com/lolagarden)
-- Backend scaffolding
-- contribution 2
-- ...
+- Backend scaffolding and set up
+- Time's Up, Waiting and Results Screen
+- Setting up interactions in backend
+- Wiki: high level architecture, APIs 
 
 ***
 
@@ -28,8 +29,9 @@ Each team member is listed below, along with their Github ID and contributions.
 
 **Rupert Moran-Adcock**: [rmoradc](https://github.com/rmoradc)
 - Git templates
-- contribution 2
-- ...
+- Distance API calls and search algorithm for restaurants
+- Getting Ready screen
+- Wiki: dev environment 
 
 ***
 
