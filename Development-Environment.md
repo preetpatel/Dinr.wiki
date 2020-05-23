@@ -1,12 +1,6 @@
 ## Setup and system requirements
 
-TODO: Write required software, versions, etc. here
-
-***
-
-## Setting up the database
-
-TODO: Write instructions to create and set up database here
+TODO: Write the required software, versions, etc. here
 
 ***
 
