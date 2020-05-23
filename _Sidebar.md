@@ -20,7 +20,6 @@
 ***
 
 ### Prototyping
-* [Low Fidelity Designs](https://github.com/PreetPatel/Dinr/wiki/Low-Fidelity-Designs)
 * [High Fidelity Designs](https://github.com/PreetPatel/Dinr/wiki/High-Fidelity-Designs)
 
 ***
@@ -28,7 +27,6 @@
 ### Architecture
 #### Back End Architecture
 * [High-Level Architecture](https://github.com/PreetPatel/Dinr/wiki/High-Level-Architecture)
-* [Database Schema](https://github.com/PreetPatel/Dinr/wiki/Database-Schema)
 * [APIs](https://github.com/PreetPatel/Dinr/wiki/APIs)
 #### Front End Architecture
 * [Components](https://github.com/PreetPatel/Dinr/wiki/Components)
