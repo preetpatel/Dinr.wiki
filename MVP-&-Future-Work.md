@@ -16,7 +16,7 @@ Our goal is to complete the MVP (must-have) features as well as the should-have 
 
 **_Must-have (MVP):_**
 * The user should be able to create a session and add other users to this session to start a round
-* The session should have a pre-specified price range, maximum distance (based off a chosen location) and the cuisine of the restaurant
+* The session should have a pre-specified price range and the cuisine of the restaurant
 * A user should be able to select multiple cuisines for a session
 * Restaurant profiles should display basic information that will allow the user to decide whether they would like to eat there or not. Information could include but is not limited to the name of the restaurant, its location/distance, ratings, opening hours and images 
 * All users should get exactly two minutes to swipe through the same restaurants which they can like, dislike or super-like
