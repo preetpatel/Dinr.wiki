@@ -6,6 +6,8 @@ TODO: Write the required software, versions, etc. here
 
 ## Running the back end
 
+You must be in the server folder to run these commands successfully.
+
 ### Usage
 
 #### Install dependencies
@@ -29,6 +31,8 @@ npm run test
 ***
 
 ## Running the front end
+
+You must be in the mobile-app folder to run these commands successfully.
 
 ### Usage
 
