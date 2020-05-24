@@ -1,5 +1,5 @@
 # API Keys
-Dinr uses the Zomato api key to get results however, the free version of this key is limited to 1000 calls per day, this can be easily exceeded. If you are planning to test or develop the application please provide your own key. You can generate one [here](https://developers.zomato.com/api). The key can be found in the restaurants.service.tsx file.
+Dinr makes use of the Zomato api key to search nearby restaurants. However, the free version of this key is limited to 1000 calls per day, this can be easily exceeded. If you are planning to test or develop the application please provide your own key. You can generate one [here](https://developers.zomato.com/api). The key can be found in the restaurants.service.tsx file.
 
 # Setting up the Backend
 ## Dependencies
