@@ -1,4 +1,6 @@
-All meetings have been carried out over Zoom video calls to adhere with social distancing rules during the COVID-19 pandemic. All other communication is carried out over Slack, Google Drive and using Git issues.
+All meetings have been carried out over Zoom video calls to adhere with social distancing rules during the COVID-19 pandemic. All other communication is carried out over Messenger, Google Drive and using Git issues.
+
+Zoom meetings were only held when necessary and most communication was done over Messenger to assign tasks.
 
 ### Meetings:
 
