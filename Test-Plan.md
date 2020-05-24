@@ -10,6 +10,7 @@
    - setup.service.spec
    - app.controller.spec
 - Testing for the search service was done manually due to the variation of parameters and search possibilities and limitations on exhaustive use of the Zomato API.
+
 Backend testing can be run using the command _**npm test**_ 
 
 
