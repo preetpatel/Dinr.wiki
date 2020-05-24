@@ -27,7 +27,7 @@ Each team member is listed below, along with their Github ID and contributions.
 - High fidelity designs
 - Swipe screen
 - Server implementation
-- Linking the front end and server implementation
+- Linking the front end and server
 
 ***
 
