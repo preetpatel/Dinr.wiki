@@ -1,3 +1,6 @@
+# API Keys
+Dinr uses the Zomato api key to get results however, the free version of this key is limited to 1000 calls per day, this can be easily exceeded. If you are planning to test or develop the application please provide your own key. You can generate one [here](https://developers.zomato.com/api). The key can be found in the restaurants.service.tsx file.
+
 # Setting up the Backend
 ## Dependencies
 The backend of this application is built in typescript using Node Js and Nest Js. 
@@ -28,7 +31,7 @@ Like the backend, the front end is coded in typescript. You will need yarn insta
 
 ## Setup  
 ### Android 
-To run the project locally on an Android emulator you will need to have Android Studio installed and running on your system. To ensure your environment is setup properly please follow the instructions found [here](https://reactnative.dev/docs/environment-setup). Carry out the steps under the "React Native CLI Quickstart" tab for your operating system.
+To run the project locally on an Android emulator you will need to have Android Studio installed and running on your system. To ensure your environment is setup properly please follow the instructions found [here](https://reactnative.dev/docs/environment-setup). Carry out the steps under the "React Native CLI Quickstart" tab for your operating system. Dinr was developed on a Pixel with Android 9.0.
 ### IOS
 If you wish to run Dinr on ios you will need a MacOS development environment and the following tools.
 - Xcode and Command Line Tools. Installation instructions for both can be found [here.](https://www.embarcadero.com/starthere/xe5/mobdevsetup/ios/en/installing_xcode.html)
