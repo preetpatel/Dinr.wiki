@@ -7,8 +7,10 @@ Each team member is listed below, along with their Github ID and contributions.
 
 **Gargi Bansal**: [gargi-bansal](https://github.com/PreetPatel)
 - CI/CD setup
-- Wiki documentation
-- ...
+- Wiki documentation: Wiki pages under Overview, Contribution, Scope, Prototyping and Management sections
+- Added app logo, Splash Screen, Home Screen, Setup Session Screen
+- Assisted with other UI components and functionality
+- Created/modified some high-fidelity designs
 
 ***
 
@@ -22,7 +24,9 @@ Each team member is listed below, along with their Github ID and contributions.
 
 **Preet Patel (Team Leader)**: [PreetPatel](https://github.com/PreetPatel)
 - Initial project setup
-- contribution 2
+- High fidelity designs
+- Swipe screen
+- Server implementation
 - ...
 
 ***
