@@ -1,6 +1,8 @@
 # API Keys
 Dinr makes use of the Zomato api key to search nearby restaurants. However, the free version of this key is limited to 1000 calls per day, this can be easily exceeded. If you are planning to test or develop the application please provide your own key. You can generate one [here](https://developers.zomato.com/api). The key can be found in the server/config.ts file.
 
+A word of caution. Due to Zomato’s API limit, a single key may only last 4-5 sessions. Since this project was not meant for production, this compromise was deemed fair. 
+
 # Setting up the Backend
 ## Dependencies
 The backend of this application is built in typescript using Node Js and Nest Js. 
