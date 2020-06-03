@@ -9,3 +9,5 @@ Dinr is a mobile application that makes it easier to discover new restaurants an
 To contribute to this project, see how to [Get Started](https://github.com/PreetPatel/Dinr/wiki/Getting-Started).
 
 This application was developed as a submission for our group project in the _SOFTENG 750: Software Development Methodologies_ course.
+
+**Important Note**: The chosen platform of development for this project was iOS, particularly iPhone's with a notch (iPhone X and above). Although the team has ensured that cross compatibility with Android devices remain, we offer no guarantee that the build will work for you on Android
